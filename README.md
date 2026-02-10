@@ -65,7 +65,7 @@ Ensure JDK 8+ is installed
 
 Step 3 – Run
 
-Run Main.java
+Run App.java
 
 Game window will open
 
@@ -97,5 +97,5 @@ Sapna Bali
 Java Backend Developer
 📧 sapnabali45@gmail.com
 
-🔗 GitHub: https://github.com/Sapnabali981
+🔗 GitHub: https://github.com/Sapnabali981/DinoDashApplication
 
